@@ -77,9 +77,15 @@ function setPriv(i){
     f.style.transform=k===i?'rotate(0deg) translateY(0)':k<i?`rotate(${k%2?4:-5}deg) translateY(-30px) scale(.94)`:`rotate(${k%2?6:-6}deg) translateY(60px)`;f.style.zIndex=k===i?3:1});
 }
 
+function hdrTone(){
+  const hd=$('.hdr'); if(!hd)return; const y=44; let lt=false;
+  for(const s of $$('[data-lt],.day')){const r=s.getBoundingClientRect();if(r.top<=y&&r.bottom>y){lt=s.classList.contains('day')?($('.day').dataset.tone==='l'):true;break}}
+  hd.classList.toggle('lt',lt);
+}
 function frame(){
   raf=0;
   const H=innerHeight;
+  hdrTone();
   /* whatsapp */
   const wa=$('.wa'); if(wa)wa.classList.toggle('show',scrollY>H*.9);
   if(RM)return;
@@ -113,7 +119,7 @@ function frame(){
       $$('.col>div',pn).forEach((c,k)=>c.style.transform=`translateY(${(k?1:-1)*lerp(-120,120,lp)}px)`);
       const ci=$('.circ',pn);if(ci)ci.style.setProperty('--r',lerp(16,78,ease(cl((lp-.2)/.5)))+'%');});
     const st=$('.day .stick');if(bg)st.style.backgroundColor=bg;
-    $('.arc').style.color=tone==='d'?'#f4efe6':'#1b1916';
+    $('.arc').style.color=tone==='d'?'#f4efe6':'#1b1916';day.dataset.tone=tone;
     if(arcLen){arcPath.style.strokeDashoffset=arcLen*(1-p);const pt=arcPath.getPointAtLength(arcLen*p);arcDot.setAttribute('cx',pt.x);arcDot.setAttribute('cy',pt.y);
       const ts=$$('.arc text'),k=Math.min(ts.length-1,Math.floor(p*ts.length));ts.forEach((t,j)=>t.classList.toggle('on',j===k))}}
   /* privileges */
@@ -123,6 +129,7 @@ function frame(){
   /* collage */
   $$('.coll figure').forEach((f,k)=>{const p=vp(f.parentElement)-.5;f.style.transform=`translateY(${p*(k?-80:60)}px)`});
   /* private viewing reveal */
+  hdrTone();
   const pvw=$('.pv'); if(pvw){const p=ease(sp(pvw));const f=$('.pv .stick>figure');f.style.setProperty('--i',lerp(18,0,p)+'%');f.style.setProperty('--j',lerp(30,0,p)+'%')}
 }
 let raf=0;
@@ -152,4 +159,12 @@ if(form)form.addEventListener('submit',e=>{e.preventDefault();const d=new FormDa
   const body=`Name: ${d.get('name')}\nEmail: ${d.get('email')}\nPhone: ${d.get('phone')||'-'}\nInterested in: ${d.get('interest')}\n\n${d.get('message')||''}`;
   location.href='mailto:mafe@theaddressibiza.com?subject='+encodeURIComponent('Website enquiry · '+d.get('interest'))+'&body='+encodeURIComponent(body);
   m.textContent='Your email app will open with the enquiry ready to send to mafe@theaddressibiza.com.';});
+}
+{
+const nf=document.querySelector('.nf');
+if(nf)nf.addEventListener('submit',e=>{e.preventDefault();const em=nf.querySelector('#n-email').value.trim(),m=nf.querySelector('.nmsg');
+  if(!/^\S+@\S+\.\S+$/.test(em)){m.textContent='Please enter a valid email address.';return}
+  if(!nf.querySelector('#n-ok').checked){m.textContent='Please accept the privacy policy to subscribe.';return}
+  location.href='mailto:mafe@theaddressibiza.com?subject='+encodeURIComponent('Off-market list · subscription')+'&body='+encodeURIComponent('Please add me to the off-market list: '+em);
+  m.textContent='Your email app will open to confirm the subscription.';});
 }
