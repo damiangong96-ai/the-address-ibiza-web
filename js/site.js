@@ -49,7 +49,7 @@ const chrome=$('.chrome'), wa=$('.wa');
 function tickChrome(){
   const y=36; let dark=false, dk=false;
   for(const s of $$('[data-dark]')){const r=s.getBoundingClientRect();if(r.top<=y&&r.bottom>=y){dark=dk=true;break}}
-  if(gate){const r=gate.getBoundingClientRect();if(r.top<=0&&r.bottom>y&&gateT>.3)dark=true}
+  if(gate&&!gate.querySelector('.mark.plain')){const r=gate.getBoundingClientRect();if(r.top<=0&&r.bottom>y&&gateT>.3)dark=true}
   const pastGate=gate?gate.getBoundingClientRect().bottom<y:scrollY>40;
   chrome.classList.toggle('on-dark',dark);
   chrome.classList.toggle('dk',dk&&!document.body.classList.contains('menu-open'));

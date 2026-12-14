@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Firma de correo · The Address Ibiza</title>
+<meta name="robots" content="noindex">
+<style>
+  body{margin:0;background:#EEE4DA;color:#2a1a1b;font:16px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  main{max-width:760px;margin:0 auto;padding:48px 20px 80px}
+  h1{font-weight:500;font-size:26px;margin:0 0 6px;color:#4D0E13}
+  .lead{margin:0 0 30px;color:#6b5a55}
+  .card{background:#fff;border-radius:10px;padding:28px;box-shadow:0 10px 30px -18px rgba(77,14,19,.35)}
+  .bar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 0}
+  button{font:inherit;font-size:14px;font-weight:500;height:44px;padding:0 20px;border-radius:999px;border:1px solid #4D0E13;background:#4D0E13;color:#EEE4DA;cursor:pointer}
+  button.l{background:transparent;color:#4D0E13}
+  button:active{transform:scale(.97)}
+  .ok{font-size:14px;color:#4D0E13;min-height:1.4em;margin-top:10px}
+  h2{font-size:18px;font-weight:600;margin:40px 0 10px;color:#4D0E13}
+  ol{padding-left:20px;margin:0}
+  li{margin:6px 0}
+  pre{background:#fff;border-radius:8px;padding:16px;white-space:pre-wrap;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Firma de correo · The Address Ibiza</h1>
+  <p class="lead">Pulse «Copiar firma» y péguela en los ajustes de firma de su correo. Las instrucciones de cada aplicación están debajo.</p>
+
+  <div class="card">
+    <div id="sig">
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Georgia,'Times New Roman',serif;color:#2a1a1b;max-width:420px">
+  <tr><td style="padding:0 0 14px 0"><img src="https://damiangong96-ai.github.io/the-address-ibiza-web/brand/firma-logo.png" width="200" height="63" alt="The Address Ibiza" style="display:block;border:0;width:200px;height:auto"></td></tr>
+  <tr><td style="padding:0 0 12px 0;border-top:1px solid #C8A49F;font-size:0;line-height:0">&nbsp;</td></tr>
+  <tr><td style="font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:22px;color:#4D0E13;padding:0">María Fernanda Forero</td></tr>
+  <tr><td style="font-family:Helvetica,Arial,sans-serif;font-size:11px;line-height:18px;letter-spacing:1.5px;text-transform:uppercase;color:#8a6f6a;padding:2px 0 10px 0">Private Real Estate &amp; Investment Advisor</td></tr>
+  <tr><td style="font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:21px;color:#2a1a1b;padding:0">
+    <a href="tel:+34697698609" style="color:#2a1a1b;text-decoration:none">+34 697 698 609</a><br>
+    <a href="mailto:mafe@theaddressibiza.com" style="color:#2a1a1b;text-decoration:none">mafe@theaddressibiza.com</a><br>
+    <a href="https://wa.me/34697698609" style="color:#4D0E13;text-decoration:none">WhatsApp</a>
+  </td></tr>
+  <tr><td style="font-family:Helvetica,Arial,sans-serif;font-size:11px;line-height:18px;letter-spacing:2px;text-transform:uppercase;color:#8a6f6a;padding:10px 0 0 0">Ibiza · Madrid</td></tr>
+</table>
+    </div>
+    <div class="bar">
+      <button id="copy">Copiar firma</button>
+      <button class="l" id="copyText">Copiar versión de texto (móvil)</button>
+    </div>
+    <p class="ok" id="ok" role="status"></p>
+  </div>
+
+  <h2>Ordenador · Gmail</h2>
+  <ol>
+    <li>Pulse «Copiar firma».</li>
+    <li>En Gmail: rueda dentada → <b>Ver todos los ajustes</b> → pestaña <b>General</b> → <b>Firma</b> → <b>Crear</b>.</li>
+    <li>Pegue (Ctrl+V o Cmd+V), elija la firma como predeterminada para correos nuevos y respuestas, y pulse <b>Guardar cambios</b> abajo del todo.</li>
+  </ol>
+
+  <h2>Ordenador · Outlook</h2>
+  <ol>
+    <li>Pulse «Copiar firma».</li>
+    <li>Outlook: <b>Configuración</b> → <b>Cuentas</b> → <b>Firmas</b> → <b>Nueva firma</b>, pegue y guarde. Márquela como predeterminada.</li>
+  </ol>
+
+  <h2>iPhone · app Mail</h2>
+  <ol>
+    <li>Abra esta página en Safari en el iPhone y pulse «Copiar firma».</li>
+    <li>Ajustes → <b>Apps</b> → <b>Mail</b> → <b>Firma</b>, borre el texto que haya y pegue.</li>
+    <li>Si aparece sin formato, agite el iPhone y pulse <b>Deshacer cambio de atributos</b>.</li>
+  </ol>
+
+  <h2>Móvil · app de Gmail (Android o iPhone)</h2>
+  <p>La app de Gmail solo admite firma de texto. Pulse «Copiar versión de texto» y péguela en Gmail → Ajustes → su cuenta → <b>Firma para móvil</b>:</p>
+<pre id="plain">María Fernanda Forero
+Private Real Estate & Investment Advisor
+THE ADDRESS IBIZA · Ibiza · Madrid
++34 697 698 609
+mafe@theaddressibiza.com</pre>
+</main>
+<script>
+{
+  const ok=document.getElementById('ok');
+  document.getElementById('copy').addEventListener('click',async()=>{
+    const html=document.getElementById('sig').innerHTML;
+    try{
+      await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([document.getElementById('plain').textContent],{type:'text/plain'})})]);
+      ok.textContent='Firma copiada. Ya puede pegarla en su correo.';
+    }catch(e){
+      const r=document.createRange();r.selectNode(document.getElementById('sig'));const s=getSelection();s.removeAllRanges();s.addRange(r);
+      ok.textContent=document.execCommand('copy')?'Firma copiada. Ya puede pegarla en su correo.':'Seleccione la firma con el ratón y cópiela con Ctrl+C o Cmd+C.';
+      s.removeAllRanges();
+    }
+  });
+  document.getElementById('copyText').addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(document.getElementById('plain').textContent);ok.textContent='Versión de texto copiada.'}
+    catch(e){ok.textContent='Seleccione el texto de abajo y cópielo.'}
+  });
+}
+</script>
+</body>
+</html>
