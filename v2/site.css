@@ -46,7 +46,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .mbtn i{display:grid;gap:6px;width:30px}.mbtn i b{display:block;height:1px;background:currentColor;transition:transform 400ms var(--ease)}
 .logo{display:block}
 .lg{display:block;width:150px;aspect-ratio:3.16;background:currentColor;-webkit-mask:url(../brand/logo.svg) center/contain no-repeat;mask:url(../brand/logo.svg) center/contain no-repeat}
-.sigrow .lg{width:min(560px,70%);margin:0 auto;background:#F3E6D3;opacity:1}
+.sigrow .lg{width:min(560px,70%);margin:0 auto;background:#F6E2E2;opacity:1}
 .logo b{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2.2vw,30px);letter-spacing:.14em;padding-left:.14em}
 .logo span{font-size:8px;letter-spacing:.5em;margin-top:6px;padding-left:.5em}
 .enq{justify-self:end;font-size:14px;height:44px;display:flex;align-items:center;position:relative}
