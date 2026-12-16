@@ -1,0 +1,99 @@
+{
+  "name": "Sunset Villa",
+  "published": true,
+  "order": 4,
+  "operation": "long-term",
+  "category": "villa",
+  "kind": "Villa",
+  "zone": "cala-conta",
+  "area": "Cala Conta · Ibiza",
+  "price": "€10,000 / month",
+  "price_note": "Regular property maintenance and the specified services are included. Electricity and heating oil are not.",
+  "title": "A contemporary villa facing the sunset",
+  "lead": "410 m² on a private 21,000 m² plot, with a pool and sea views, to enjoy Ibiza all year round.",
+  "short": "A contemporary villa above the sunset coast.",
+  "description": "A contemporary villa for long-term rental in Cala Conta, in a private and tranquil setting surrounded by nature, with views of the sea and the sunset.\n\nIts 410 m² sit on a private plot of 21,000 m². Contemporary architecture, natural materials and careful interior design create a warm, elegant atmosphere. The four double bedrooms each have an en-suite bathroom, air conditioning and fitted wardrobes, with direct garden access or views over the landscape.\n\nThe main living area combines a fully equipped kitchen with island, a dining room and a living room with fireplace, with large windows opening onto gardens and terraces. Outside: a private pool, covered outdoor dining, a sun deck, chill-out areas and mature Mediterranean gardens. The villa is let fully furnished and equipped.",
+  "facts": [
+    {
+      "value": "410",
+      "label": "m² built"
+    },
+    {
+      "value": "21,000",
+      "label": "m² plot"
+    },
+    {
+      "value": "4",
+      "label": "double bedrooms"
+    },
+    {
+      "value": "4 + 1",
+      "label": "en-suite bathrooms and guest WC"
+    }
+  ],
+  "features": [
+    {
+      "label": "Outdoors",
+      "value": "Private pool, covered dining, sun deck and chill-out areas"
+    },
+    {
+      "label": "Garden",
+      "value": "Mature Mediterranean garden"
+    },
+    {
+      "label": "Interior",
+      "value": "Open kitchen with island and living room with fireplace"
+    },
+    {
+      "label": "Climate",
+      "value": "Air conditioning in every bedroom"
+    },
+    {
+      "label": "Energy",
+      "value": "Solar panels"
+    },
+    {
+      "label": "Security",
+      "value": "Private access and alarm system"
+    },
+    {
+      "label": "Furnishing",
+      "value": "Fully furnished and equipped"
+    },
+    {
+      "label": "Availability",
+      "value": "Available now"
+    }
+  ],
+  "location": "Cala Conta, on the west coast of Ibiza, in a natural setting with open sea views.",
+  "hero": "img/sunset-villa/sunset-villa-01.jpg",
+  "gallery": [
+    "img/sunset-villa/sunset-villa-02.jpg",
+    "img/sunset-villa/sunset-villa-03.jpg",
+    "img/sunset-villa/sunset-villa-04.jpg",
+    "img/sunset-villa/sunset-villa-05.jpg",
+    "img/sunset-villa/sunset-villa-06.jpg",
+    "img/sunset-villa/sunset-villa-07.jpg",
+    "img/sunset-villa/sunset-villa-08.jpg",
+    "img/sunset-villa/sunset-villa-09.jpg",
+    "img/sunset-villa/sunset-villa-10.jpg",
+    "img/sunset-villa/sunset-villa-11.jpg",
+    "img/sunset-villa/sunset-villa-12.jpg",
+    "img/sunset-villa/sunset-villa-13.jpg",
+    "img/sunset-villa/sunset-villa-14.jpg",
+    "img/sunset-villa/sunset-villa-15.jpg",
+    "img/sunset-villa/sunset-villa-16.jpg",
+    "img/sunset-villa/sunset-villa-17.jpg",
+    "img/sunset-villa/sunset-villa-18.jpg",
+    "img/sunset-villa/sunset-villa-19.jpg",
+    "img/sunset-villa/sunset-villa-20.jpg",
+    "img/sunset-villa/sunset-villa-21.jpg",
+    "img/sunset-villa/sunset-villa-22.jpg",
+    "img/sunset-villa/sunset-villa-23.jpg",
+    "img/sunset-villa/sunset-villa-24.jpg",
+    "img/sunset-villa/sunset-villa-25.jpg",
+    "img/sunset-villa/sunset-villa-26.jpg",
+    "img/sunset-villa/sunset-villa-27.jpg"
+  ],
+  "video": ""
+}

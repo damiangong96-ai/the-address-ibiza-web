@@ -1,0 +1,99 @@
+{
+  "name": "Ca n'Amara",
+  "published": true,
+  "order": 1,
+  "operation": "sale",
+  "category": "finca",
+  "kind": "Blakstad finca",
+  "zone": "san-rafael",
+  "area": "San Rafael · Ibiza",
+  "price": "€7,495,000",
+  "price_note": "",
+  "title": "A Blakstad finca with a character of its own",
+  "lead": "Authentic Ibizan architecture and an interior full of colour, art and personality, a short walk from the village of San Rafael.",
+  "short": "A finca of colour and character, a short walk from the village.",
+  "description": "Ca n'Amara is a recently completed Blakstad finca in the heart of San Rafael, with 420 m² of living space on a plot of 15,156 m². The architecture is authentic Ibiza; the interior is emphatically not: colour, art and character. That is what makes Ca n'Amara so unique.\n\nA long driveway leads to a white entrance gate, beyond which the grounds unfold among palm trees, cypresses and low natural stone walls. The setting offers peace and privacy, while the centre of San Rafael is within walking distance and Ibiza Town is less than ten minutes away by car.\n\nThe rooms are generous: a bright living space with large windows and sliding doors, a kitchen with a porch and a separate fireplace room whose large window opens onto the valley. The long kitchen island and the dining room overlooking the pool form the heart of the home. The ground floor also includes a cinema and ample space to make your own.\n\nBuilt in the tradition of Ibizan craftsmanship, with sturdy white walls, a flat roof, solid wooden doors and ceilings of sabina beams, the finca has underfloor heating for the cooler months. Outside, the spacious pool is the centrepiece of a garden made for outdoor living, surrounded by terraces and sheltered lounge areas beneath wooden pergolas.",
+  "facts": [
+    {
+      "value": "420",
+      "label": "m² living space"
+    },
+    {
+      "value": "15,156",
+      "label": "m² plot"
+    },
+    {
+      "value": "6",
+      "label": "bedrooms"
+    },
+    {
+      "value": "3",
+      "label": "bathrooms"
+    }
+  ],
+  "features": [
+    {
+      "label": "Architecture",
+      "value": "Recently completed Blakstad finca"
+    },
+    {
+      "label": "Interior",
+      "value": "White walls, sabina beams and solid wooden doors"
+    },
+    {
+      "label": "Rooms",
+      "value": "Living room, fireplace room, kitchen with porch and island, dining room and cinema"
+    },
+    {
+      "label": "Heating",
+      "value": "Underfloor heating"
+    },
+    {
+      "label": "Sound",
+      "value": "Sonos installation"
+    },
+    {
+      "label": "Water",
+      "value": "Private water well"
+    },
+    {
+      "label": "Outdoors",
+      "value": "Pool, terraces and wooden pergolas"
+    },
+    {
+      "label": "Grounds",
+      "value": "Room for a vegetable garden, outdoor gym or yurt"
+    }
+  ],
+  "location": "Within walking distance of San Rafael village and less than ten minutes by car from Ibiza Town.",
+  "hero": "img/ca-namara/ca-namara-01.jpg",
+  "gallery": [
+    "img/ca-namara/ca-namara-02.jpg",
+    "img/ca-namara/ca-namara-03.jpg",
+    "img/ca-namara/ca-namara-04.jpg",
+    "img/ca-namara/ca-namara-05.jpg",
+    "img/ca-namara/ca-namara-06.jpg",
+    "img/ca-namara/ca-namara-07.jpg",
+    "img/ca-namara/ca-namara-08.jpg",
+    "img/ca-namara/ca-namara-09.jpg",
+    "img/ca-namara/ca-namara-10.jpg",
+    "img/ca-namara/ca-namara-11.jpg",
+    "img/ca-namara/ca-namara-12.jpg",
+    "img/ca-namara/ca-namara-13.jpg",
+    "img/ca-namara/ca-namara-14.jpg",
+    "img/ca-namara/ca-namara-15.jpg",
+    "img/ca-namara/ca-namara-16.jpg",
+    "img/ca-namara/ca-namara-17.jpg",
+    "img/ca-namara/ca-namara-18.jpg",
+    "img/ca-namara/ca-namara-19.jpg",
+    "img/ca-namara/ca-namara-20.jpg",
+    "img/ca-namara/ca-namara-21.jpg",
+    "img/ca-namara/ca-namara-22.jpg",
+    "img/ca-namara/ca-namara-23.jpg",
+    "img/ca-namara/ca-namara-24.jpg",
+    "img/ca-namara/ca-namara-25.jpg",
+    "img/ca-namara/ca-namara-26.jpg",
+    "img/ca-namara/ca-namara-27.jpg"
+  ],
+  "video": ""
+}

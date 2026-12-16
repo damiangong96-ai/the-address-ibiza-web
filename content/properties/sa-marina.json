@@ -1,0 +1,98 @@
+{
+  "name": "Sa Marina",
+  "published": true,
+  "order": 3,
+  "operation": "sale",
+  "category": "apartment",
+  "kind": "Apartment",
+  "zone": "marina-botafoch",
+  "area": "Marina Botafoch · Ibiza",
+  "price": "€2,250,000",
+  "price_note": "Sold fully furnished and equipped.",
+  "title": "Sea and Dalt Vila views from Marina Botafoch",
+  "lead": "184 m² with three en-suite bedrooms and a large terrace facing the old town, in one of Ibiza’s most sought-after neighbourhoods.",
+  "short": "Three en-suite bedrooms facing Dalt Vila and the sea.",
+  "description": "An exclusive apartment for sale in Marina Botafoch, one of the most prestigious residential areas in Ibiza. Its 184 m² built (180 m² usable) combine generous space, contemporary design and a privileged location, with views of the sea, Dalt Vila and Ibiza Town.\n\nIt offers three large bedrooms, each with its own en-suite bathroom, a bright living and dining area, an entrance hall, a guest toilet, an open designer kitchen with a central island, a laundry room and access to a magnificent terrace with panoramic views.\n\nInteriors feature wooden floors, high-quality finishes, fitted wardrobes, double-glazed PVC windows and central air conditioning. The apartment is sold fully furnished and equipped, ready to move into, and includes a parking space.",
+  "facts": [
+    {
+      "value": "184",
+      "label": "m² built"
+    },
+    {
+      "value": "180",
+      "label": "m² usable"
+    },
+    {
+      "value": "3",
+      "label": "en-suite bedrooms"
+    },
+    {
+      "value": "3 + 1",
+      "label": "bathrooms and guest WC"
+    }
+  ],
+  "features": [
+    {
+      "label": "Views",
+      "value": "Sea, Dalt Vila and Ibiza Town"
+    },
+    {
+      "label": "Kitchen",
+      "value": "Open designer kitchen with central island"
+    },
+    {
+      "label": "Finishes",
+      "value": "Wooden floors and fitted wardrobes"
+    },
+    {
+      "label": "Climate",
+      "value": "Central air conditioning"
+    },
+    {
+      "label": "Windows",
+      "value": "Double-glazed PVC"
+    },
+    {
+      "label": "Outdoors",
+      "value": "Large terrace and balcony"
+    },
+    {
+      "label": "Parking",
+      "value": "One space included"
+    },
+    {
+      "label": "Building",
+      "value": "Exterior-facing, with lift, built in 2009"
+    }
+  ],
+  "location": "Paseo Joan Carles I, Marina Botafoch. Minutes from Marina Ibiza, fine dining, boutiques, beaches, international schools and all amenities.",
+  "hero": "img/sa-marina/sa-marina-01.jpg",
+  "gallery": [
+    "img/sa-marina/sa-marina-02.jpg",
+    "img/sa-marina/sa-marina-03.jpg",
+    "img/sa-marina/sa-marina-04.jpg",
+    "img/sa-marina/sa-marina-05.jpg",
+    "img/sa-marina/sa-marina-06.jpg",
+    "img/sa-marina/sa-marina-07.jpg",
+    "img/sa-marina/sa-marina-08.jpg",
+    "img/sa-marina/sa-marina-09.jpg",
+    "img/sa-marina/sa-marina-10.jpg",
+    "img/sa-marina/sa-marina-11.jpg",
+    "img/sa-marina/sa-marina-12.jpg",
+    "img/sa-marina/sa-marina-13.jpg",
+    "img/sa-marina/sa-marina-14.jpg",
+    "img/sa-marina/sa-marina-15.jpg",
+    "img/sa-marina/sa-marina-16.jpg",
+    "img/sa-marina/sa-marina-17.jpg",
+    "img/sa-marina/sa-marina-18.jpg",
+    "img/sa-marina/sa-marina-19.jpg",
+    "img/sa-marina/sa-marina-20.jpg",
+    "img/sa-marina/sa-marina-21.jpg",
+    "img/sa-marina/sa-marina-22.jpg",
+    "img/sa-marina/sa-marina-23.jpg",
+    "img/sa-marina/sa-marina-24.jpg",
+    "img/sa-marina/sa-marina-25.jpg",
+    "img/sa-marina/sa-marina-26.jpg"
+  ],
+  "video": ""
+}

@@ -1,0 +1,181 @@
+# Panel de propiedades de The Address Ibiza (Pages CMS · https://app.pagescms.org)
+media:
+  input: img/uploads
+  output: img/uploads
+
+content:
+  - name: properties
+    label: Propiedades
+    description: "Cada ficha es una página de la web. Escribe los textos en inglés (la web está en inglés). Al guardar, la web se actualiza sola en 1-2 minutos."
+    type: collection
+    path: content/properties
+    format: json
+    filename: "{primary}.json"
+    view:
+      primary: name
+      fields: [name, price, operation, published]
+      sort: [order, name]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: name
+        label: Nombre de la propiedad
+        description: "Ej.: Can Jurat. También da nombre a la página."
+        type: string
+        required: true
+      - name: published
+        label: Publicada en la web
+        description: "Desmárcalo para ocultarla sin borrarla (por ejemplo, si se vende)."
+        type: boolean
+        default: true
+      - name: order
+        label: Orden
+        description: "1 aparece primero. Las cuatro primeras salen en la portada."
+        type: number
+        default: 10
+      - name: operation
+        label: Operación
+        type: select
+        default: sale
+        options:
+          values:
+            - value: sale
+              label: Venta
+            - value: long-term
+              label: Alquiler larga temporada
+            - value: rent
+              label: Alquiler
+            - value: holiday
+              label: Alquiler vacacional
+      - name: category
+        label: Tipo (para la portada)
+        type: select
+        default: villa
+        options:
+          values:
+            - value: finca
+              label: Finca
+            - value: villa
+              label: Villa
+            - value: apartment
+              label: Apartamento
+      - name: kind
+        label: Tipo, como se muestra
+        description: "Ej.: Villa, Finca, Penthouse, Blakstad finca."
+        type: string
+        default: Villa
+      - name: zone
+        label: Zona (coloca el punto en el mapa)
+        type: select
+        default: santa-eulalia
+        options:
+          values:
+          - value: ibiza-town
+            label: "Ibiza Town"
+          - value: marina-botafoch
+            label: "Marina Botafoch"
+          - value: talamanca
+            label: "Talamanca"
+          - value: jesus
+            label: "Jesús"
+          - value: santa-eulalia
+            label: "Santa Eulalia"
+          - value: es-canar
+            label: "Es Canar"
+          - value: san-carlos
+            label: "San Carlos"
+          - value: san-juan
+            label: "San Juan"
+          - value: portinatx
+            label: "Portinatx"
+          - value: san-miguel
+            label: "San Miguel"
+          - value: santa-gertrudis
+            label: "Santa Gertrudis"
+          - value: san-rafael
+            label: "San Rafael"
+          - value: san-antonio
+            label: "San Antonio"
+          - value: cala-conta
+            label: "Cala Conta"
+          - value: cala-tarida
+            label: "Cala Tarida"
+          - value: sant-josep
+            label: "Sant Josep"
+          - value: es-cubells
+            label: "Es Cubells"
+          - value: cala-jondal
+            label: "Cala Jondal"
+          - value: playa-den-bossa
+            label: "Playa d’en Bossa"
+      - name: area
+        label: Ubicación, texto corto
+        description: "Ej.: Sant Josep de sa Talaia · Ibiza"
+        type: string
+      - name: price
+        label: Precio
+        description: "Ej.: €6,450,000 o €10,000 / month. Vacío = Price on request."
+        type: string
+      - name: price_note
+        label: Nota bajo el precio (opcional)
+        description: "Ej.: Sold fully furnished. / 4% + VAT commission to share."
+        type: string
+      - name: title
+        label: Titular
+        description: "Frase grande de la ficha. Ej.: Sea and sunset views among the pines"
+        type: string
+      - name: lead
+        label: Resumen (1-2 frases)
+        description: "Sale en la tarjeta de la portada y en Google."
+        type: text
+      - name: short
+        label: Frase para el mapa
+        description: "Una línea. Si lo dejas vacío se usa el resumen."
+        type: string
+      - name: description
+        label: Descripción
+        description: "Separa los párrafos con una línea en blanco."
+        type: text
+      - name: facts
+        label: Cifras destacadas
+        description: "Ej.: 380 · m² built / 5 · bedrooms. Mejor 3 o 4."
+        type: object
+        list: true
+        fields:
+          - name: value
+            label: Cifra
+            type: string
+          - name: label
+            label: Texto
+            type: string
+      - name: features
+        label: Características
+        description: "Ej.: Pool · Heated saltwater pool"
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Característica
+            type: string
+          - name: value
+            label: Detalle
+            type: string
+      - name: location
+        label: Texto de ubicación
+        description: "Ej.: Five minutes from the village and 20 minutes from Ibiza Town."
+        type: text
+      - name: hero
+        label: Foto principal
+        description: "Horizontal, en JPG. Se optimiza sola."
+        type: image
+        required: true
+      - name: gallery
+        label: Galería de fotos
+        description: "Añade las fotos en el orden en que quieres que salgan (JPG)."
+        type: image
+        list: true
+      - name: video
+        label: Vídeo de portada (opcional)
+        description: "MP4 corto y ligero (menos de 20 MB). Si lo pones, sustituye a la foto principal arriba."
+        type: file

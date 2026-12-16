@@ -1,0 +1,106 @@
+{
+  "name": "Can Jurat",
+  "published": true,
+  "order": 2,
+  "operation": "sale",
+  "category": "finca",
+  "kind": "Finca",
+  "zone": "sant-josep",
+  "area": "Sant Josep de sa Talaia · Ibiza",
+  "price": "€6,450,000",
+  "price_note": "",
+  "title": "A private finca estate in the Sant Josep countryside",
+  "lead": "Authentic Ibizan charm and contemporary design on 55,600 m² of land, with sea, mountain and sunset views.",
+  "short": "A private estate among pines, with sea and sunset views.",
+  "description": "Can Jurat is a private finca estate in the peaceful countryside of Sant Josep de sa Talaia. Set on approximately 55,600 m² of land, it offers exceptional privacy and a serene connection to nature, while remaining within easy reach of Ibiza Town and the island's beaches.\n\nThe house offers around 380 m² of living space over two floors, with five bedrooms and five bathrooms. It blends traditional Ibizan architecture with refined contemporary design: bright open-plan living areas, underfloor heating, air conditioning and a fireplace.\n\nHighlights include a designer kitchen with Gaggenau and Bora appliances, Sabina wood ceilings and a freestanding copper bathtub. Multiple terraces and outdoor living areas, some with direct pool access, create a seamless indoor-outdoor lifestyle.",
+  "facts": [
+    {
+      "value": "380",
+      "label": "m² living space"
+    },
+    {
+      "value": "55,600",
+      "label": "m² plot"
+    },
+    {
+      "value": "5",
+      "label": "bedrooms"
+    },
+    {
+      "value": "5",
+      "label": "bathrooms"
+    }
+  ],
+  "features": [
+    {
+      "label": "Architecture",
+      "value": "Traditional Ibizan finca with modern design, over two floors"
+    },
+    {
+      "label": "Kitchen",
+      "value": "Designer kitchen with Gaggenau and Bora appliances"
+    },
+    {
+      "label": "Details",
+      "value": "Sabina wood ceilings, copper bathtub and fireplace"
+    },
+    {
+      "label": "Climate",
+      "value": "Underfloor heating and air conditioning"
+    },
+    {
+      "label": "Outdoors",
+      "value": "Natural pool and multiple terraces"
+    },
+    {
+      "label": "Privacy",
+      "value": "Private entrances to several bedrooms"
+    },
+    {
+      "label": "Water and energy",
+      "value": "Private water well and solar panels"
+    },
+    {
+      "label": "Views",
+      "value": "Sea, mountains and sunset"
+    }
+  ],
+  "location": "In southwest Ibiza, close to Cala Comte, Cala Bassa and Cala d’Hort, with easy access to Ibiza Town.",
+  "hero": "img/can-jurat/can-jurat-01.jpg",
+  "gallery": [
+    "img/can-jurat/can-jurat-02.jpg",
+    "img/can-jurat/can-jurat-03.jpg",
+    "img/can-jurat/can-jurat-04.jpg",
+    "img/can-jurat/can-jurat-05.jpg",
+    "img/can-jurat/can-jurat-06.jpg",
+    "img/can-jurat/can-jurat-07.jpg",
+    "img/can-jurat/can-jurat-08.jpg",
+    "img/can-jurat/can-jurat-09.jpg",
+    "img/can-jurat/can-jurat-10.jpg",
+    "img/can-jurat/can-jurat-11.jpg",
+    "img/can-jurat/can-jurat-12.jpg",
+    "img/can-jurat/can-jurat-13.jpg",
+    "img/can-jurat/can-jurat-14.jpg",
+    "img/can-jurat/can-jurat-15.jpg",
+    "img/can-jurat/can-jurat-16.jpg",
+    "img/can-jurat/can-jurat-17.jpg",
+    "img/can-jurat/can-jurat-18.jpg",
+    "img/can-jurat/can-jurat-19.jpg",
+    "img/can-jurat/can-jurat-20.jpg",
+    "img/can-jurat/can-jurat-21.jpg",
+    "img/can-jurat/can-jurat-22.jpg",
+    "img/can-jurat/can-jurat-23.jpg",
+    "img/can-jurat/can-jurat-24.jpg",
+    "img/can-jurat/can-jurat-25.jpg",
+    "img/can-jurat/can-jurat-26.jpg",
+    "img/can-jurat/can-jurat-27.jpg",
+    "img/can-jurat/can-jurat-28.jpg",
+    "img/can-jurat/can-jurat-29.jpg",
+    "img/can-jurat/can-jurat-30.jpg",
+    "img/can-jurat/can-jurat-31.jpg",
+    "img/can-jurat/can-jurat-32.jpg",
+    "img/can-jurat/can-jurat-33.jpg",
+    "img/can-jurat/can-jurat-34.jpg"
+  ],
+  "video": "video/can-jurat-hero.mp4"
+}

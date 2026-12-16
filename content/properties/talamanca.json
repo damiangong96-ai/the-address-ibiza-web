@@ -1,0 +1,88 @@
+{
+  "name": "High-End Apartment",
+  "published": true,
+  "order": 5,
+  "operation": "rent",
+  "category": "apartment",
+  "kind": "Apartment",
+  "zone": "talamanca",
+  "area": "Talamanca · Ibiza",
+  "price": "",
+  "price_note": "",
+  "title": "Light, terrace and views, three minutes from the beach",
+  "lead": "A brand-new four-bedroom apartment in a luxury development with pools, gym and 24-hour security.",
+  "short": "A new four-bedroom home, three minutes from the beach.",
+  "description": "A brand-new apartment in a luxury residential development of 54 homes across 10 blocks, just a three-minute walk from Talamanca beach and the daily life of Ibiza.\n\nFour bedrooms and a large living-dining room open onto a terrace with beautiful views. With high-end finishes and a tasteful selection of furniture, it is the perfect choice for those who love open spaces filled with natural light.",
+  "facts": [
+    {
+      "value": "200",
+      "label": "m² built"
+    },
+    {
+      "value": "40",
+      "label": "m² terrace"
+    },
+    {
+      "value": "4",
+      "label": "bedrooms"
+    },
+    {
+      "value": "4",
+      "label": "bathrooms"
+    }
+  ],
+  "features": [
+    {
+      "label": "Condition",
+      "value": "Brand new"
+    },
+    {
+      "label": "Equipment",
+      "value": "Underfloor heating, electric blinds, home automation and air conditioning"
+    },
+    {
+      "label": "Security",
+      "value": "Safety glass and 24-hour security"
+    },
+    {
+      "label": "Shared areas",
+      "value": "Indoor and outdoor pools, gym and gardens"
+    },
+    {
+      "label": "Parking",
+      "value": "Two spaces and a storage room included"
+    },
+    {
+      "label": "Beach",
+      "value": "A 3-minute walk to Talamanca"
+    }
+  ],
+  "location": "Talamanca, a three-minute walk from the beach and close to Ibiza Town.",
+  "hero": "img/talamanca/talamanca-01.jpg",
+  "gallery": [
+    "img/talamanca/talamanca-02.jpg",
+    "img/talamanca/talamanca-03.jpg",
+    "img/talamanca/talamanca-04.jpg",
+    "img/talamanca/talamanca-05.jpg",
+    "img/talamanca/talamanca-06.jpg",
+    "img/talamanca/talamanca-07.jpg",
+    "img/talamanca/talamanca-08.jpg",
+    "img/talamanca/talamanca-09.jpg",
+    "img/talamanca/talamanca-10.jpg",
+    "img/talamanca/talamanca-11.jpg",
+    "img/talamanca/talamanca-12.jpg",
+    "img/talamanca/talamanca-13.jpg",
+    "img/talamanca/talamanca-14.jpg",
+    "img/talamanca/talamanca-15.jpg",
+    "img/talamanca/talamanca-16.jpg",
+    "img/talamanca/talamanca-17.jpg",
+    "img/talamanca/talamanca-18.jpg",
+    "img/talamanca/talamanca-19.jpg",
+    "img/talamanca/talamanca-20.jpg",
+    "img/talamanca/talamanca-21.jpg",
+    "img/talamanca/talamanca-22.jpg",
+    "img/talamanca/talamanca-23.jpg",
+    "img/talamanca/talamanca-24.jpg"
+  ],
+  "video": ""
+}
