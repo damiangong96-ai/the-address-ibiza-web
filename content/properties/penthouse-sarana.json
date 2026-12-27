@@ -1,0 +1,105 @@
+{
+  "name": "Penthouse Sarana",
+  "published": true,
+  "order": 9,
+  "operation": "sale",
+  "category": "apartment",
+  "kind": "New-build duplex penthouse",
+  "zone": "ibiza-town",
+  "area": "Sarana · Ibiza",
+  "price": "€10,800,000",
+  "price_note": "New build, completed in 2024. Interior images show a furnishing proposal.",
+  "title": "A duplex penthouse with an infinity pool over the sea and Dalt Vila",
+  "lead": "1,269 m² over two floors, with three en-suite bedrooms, 802 m² of terraces and a 250 m² rooftop solarium with its own infinity pool.",
+  "short": "A new-build duplex penthouse in Sarana with a private infinity pool and views of the sea and Dalt Vila.",
+  "description": "An exclusive duplex penthouse in the Sarana building, completed in 2024 and laid out over two floors with spectacular views of the sea and of Dalt Vila.\n\nThe main floor opens into a 90 m² living and dining room and a central kitchen with a fully equipped island. There are three spacious bedrooms, all en suite, the principal with a 14 m² walk-in dressing room. Kitchen furniture and appliances are included, and the colour of the units, the worktop and the bathroom finishes (mirrors and cabinets) can be chosen to the buyer’s taste.\n\nUpstairs, a 250 m² solarium with an infinity pool and a chill-out area is the place to enjoy the Ibiza climate. The building has a communal garden planted with native vegetation, a contemporary design and 24-hour security.",
+  "facts": [
+    {
+      "value": "1,269",
+      "label": "m² built"
+    },
+    {
+      "value": "802",
+      "label": "m² terraces"
+    },
+    {
+      "value": "3",
+      "label": "en-suite bedrooms"
+    },
+    {
+      "value": "2024",
+      "label": "new build"
+    }
+  ],
+  "features": [
+    {
+      "label": "Views",
+      "value": "Sea and Dalt Vila views"
+    },
+    {
+      "label": "Rooftop",
+      "value": "250 m² solarium with private infinity pool and chill-out area"
+    },
+    {
+      "label": "Layout",
+      "value": "Duplex over two floors"
+    },
+    {
+      "label": "Living",
+      "value": "90 m² open-plan living and dining room"
+    },
+    {
+      "label": "Kitchen",
+      "value": "Designer kitchen with central island, furniture and appliances included"
+    },
+    {
+      "label": "Bedrooms",
+      "value": "Three bedrooms, all en suite; principal with a 14 m² walk-in dressing room"
+    },
+    {
+      "label": "Finishes",
+      "value": "Kitchen and bathroom finishes can be customised by the buyer"
+    },
+    {
+      "label": "Climate",
+      "value": "Central air conditioning and aerothermal energy"
+    },
+    {
+      "label": "Building",
+      "value": "Lift, communal garden and pool, concierge and 24/7 security"
+    },
+    {
+      "label": "Reference",
+      "value": "321054"
+    }
+  ],
+  "location": "Sarana, a new residential development in Ibiza, close to Ibiza Town and the marina, with views of the sea and Dalt Vila.",
+  "hero": "img/penthouse-sarana/penthouse-sarana-01.jpg",
+  "gallery": [
+    "img/penthouse-sarana/penthouse-sarana-02.jpg",
+    "img/penthouse-sarana/penthouse-sarana-03.jpg",
+    "img/penthouse-sarana/penthouse-sarana-04.jpg",
+    "img/penthouse-sarana/penthouse-sarana-05.jpg",
+    "img/penthouse-sarana/penthouse-sarana-06.jpg",
+    "img/penthouse-sarana/penthouse-sarana-07.jpg",
+    "img/penthouse-sarana/penthouse-sarana-08.jpg",
+    "img/penthouse-sarana/penthouse-sarana-09.jpg",
+    "img/penthouse-sarana/penthouse-sarana-10.jpg",
+    "img/penthouse-sarana/penthouse-sarana-11.jpg",
+    "img/penthouse-sarana/penthouse-sarana-12.jpg",
+    "img/penthouse-sarana/penthouse-sarana-13.jpg",
+    "img/penthouse-sarana/penthouse-sarana-14.jpg",
+    "img/penthouse-sarana/penthouse-sarana-15.jpg",
+    "img/penthouse-sarana/penthouse-sarana-16.jpg",
+    "img/penthouse-sarana/penthouse-sarana-17.jpg",
+    "img/penthouse-sarana/penthouse-sarana-18.jpg",
+    "img/penthouse-sarana/penthouse-sarana-19.jpg",
+    "img/penthouse-sarana/penthouse-sarana-20.jpg",
+    "img/penthouse-sarana/penthouse-sarana-21.jpg",
+    "img/penthouse-sarana/penthouse-sarana-22.jpg",
+    "img/penthouse-sarana/penthouse-sarana-23.jpg",
+    "img/penthouse-sarana/penthouse-sarana-24.jpg",
+    "img/penthouse-sarana/penthouse-sarana-25.jpg"
+  ],
+  "video": ""
+}
