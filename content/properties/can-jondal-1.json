@@ -1,7 +1,7 @@
 {
   "name": "Can Jondal 1",
-  "published": false,
-  "order": 10,
+  "published": true,
+  "order": 4,
   "operation": "holiday",
   "category": "villa",
   "kind": "Villa",
@@ -10,10 +10,14 @@
   "price": "",
   "price_note": "Rates depend on the dates and are shared on request. Includes the house team, utilities, Wi-Fi, bed linen and towels.",
   "title": "A private estate above Cala Jondal",
-  "lead": "A villa for large groups on 24,000 m² of private land, with an infinity pool facing the sea, two minutes from Cala Jondal.",
-  "short": "A holiday villa for large groups above Cala Jondal.",
-  "description": "A private luxury villa above Cala Jondal, on Ibiza’s south-west coast, made for families and groups of friends who want space, privacy and the sea in view.\n\nAround 1,100 m² of living space sit on a 24,000 m² estate. Inside: a fully equipped kitchen, a media room, a games room with billiards and a private gym. Outside: an infinity pool facing the sea, a shaded poolside terrace, a roof terrace, an outdoor dining area for the whole group and views over the sea and Formentera.\n\nA dedicated house team looks after guests during their stay, and a private chef, transfers and boat days can be arranged.",
+  "lead": "A villa for up to 12 guests on 24,000 m² of private land, with an infinity pool facing the sea, two minutes from Cala Jondal.",
+  "short": "A holiday villa for 12 guests above Cala Jondal.",
+  "description": "A private luxury villa above Cala Jondal, on Ibiza’s south-west coast, made for families and groups of friends who want space, privacy and the sea in view.\n\nAround 1,100 m² of living space sit on a 24,000 m² estate, for up to 12 guests. Inside: a fully equipped kitchen with dining for 24, a cinema room, a games room with billiards and a private gym, with air conditioning, a Sonos sound system and a flat-screen TV in every bedroom. Outside: an infinity pool facing the sea, a shaded poolside terrace, a roof terrace, an outdoor dining area for the whole group and views over the sea and Formentera. Beneath the old olive trees, a lantern-lit grove holds lounge areas, an outdoor bar and a long table for dinners under the stars.\n\nTwo members of house staff look after guests every day and the gardens are tended twice a week, and a private chef, transfers and boat days can be arranged.",
   "facts": [
+    {
+      "value": "12",
+      "label": "guests"
+    },
     {
       "value": "1,100",
       "label": "m² living space"
@@ -23,12 +27,8 @@
       "label": "m² estate"
     },
     {
-      "value": "2",
-      "label": "min to Cala Jondal"
-    },
-    {
-      "value": "15",
-      "label": "min to Ibiza Town"
+      "value": "8",
+      "label": "min to the airport"
     }
   ],
   "features": [
@@ -38,15 +38,27 @@
     },
     {
       "label": "Leisure",
-      "value": "Private gym, media room and games room with billiards"
+      "value": "Private gym, cinema room and billiards"
     },
     {
       "label": "Outdoors",
       "value": "Poolside terrace, roof terrace and outdoor dining"
     },
     {
+      "label": "Olive grove",
+      "value": "Lounge, outdoor bar and long dining table among old olive trees"
+    },
+    {
       "label": "Views",
       "value": "Sea and island views"
+    },
+    {
+      "label": "Comfort",
+      "value": "Air conditioning, Sonos and gas barbecue"
+    },
+    {
+      "label": "Security",
+      "value": "Indoor and outdoor alarm connected to a security company"
     },
     {
       "label": "Service",
@@ -63,10 +75,43 @@
     {
       "label": "Licence",
       "value": "ETV-2165-E"
+    },
+    {
+      "label": "Check-in / out",
+      "value": "From 4 pm / by 10 am, with security deposit"
     }
   ],
-  "location": "Above Cala Jondal, Sant Josep: 2 minutes to the beach, 10 minutes to the airport and 15 minutes to Ibiza Town.",
-  "hero": "",
-  "gallery": [],
-  "video": ""
+  "location": "Above Cala Jondal, Sant Josep: 8 minutes to the airport, 12 to Sant Josep and 15 to Ibiza Town.",
+  "hero": "img/can-jondal-1/can-jondal-1-01.jpg",
+  "gallery": [
+    "img/can-jondal-1/can-jondal-1-02.jpg",
+    "img/can-jondal-1/can-jondal-1-03.jpg",
+    "img/can-jondal-1/can-jondal-1-04.jpg",
+    "img/can-jondal-1/can-jondal-1-05.jpg",
+    "img/can-jondal-1/can-jondal-1-06.jpg",
+    "img/can-jondal-1/can-jondal-1-07.jpg",
+    "img/can-jondal-1/can-jondal-1-g01.jpg",
+    "img/can-jondal-1/can-jondal-1-g02.jpg",
+    "img/can-jondal-1/can-jondal-1-g03.jpg",
+    "img/can-jondal-1/can-jondal-1-g04.jpg",
+    "img/can-jondal-1/can-jondal-1-g05.jpg",
+    "img/can-jondal-1/can-jondal-1-g06.jpg",
+    "img/can-jondal-1/can-jondal-1-g07.jpg",
+    "img/can-jondal-1/can-jondal-1-g08.jpg",
+    "img/can-jondal-1/can-jondal-1-g09.jpg",
+    "img/can-jondal-1/can-jondal-1-08.jpg",
+    "img/can-jondal-1/can-jondal-1-09.jpg",
+    "img/can-jondal-1/can-jondal-1-10.jpg",
+    "img/can-jondal-1/can-jondal-1-11.jpg",
+    "img/can-jondal-1/can-jondal-1-12.jpg",
+    "img/can-jondal-1/can-jondal-1-13.jpg",
+    "img/can-jondal-1/can-jondal-1-14.jpg",
+    "img/can-jondal-1/can-jondal-1-15.jpg",
+    "img/can-jondal-1/can-jondal-1-16.jpg",
+    "img/can-jondal-1/can-jondal-1-17.jpg",
+    "img/can-jondal-1/can-jondal-1-18.jpg",
+    "img/can-jondal-1/can-jondal-1-19.jpg",
+    "img/can-jondal-1/can-jondal-1-20.jpg"
+  ],
+  "video": "video/can-jondal-1-hero.mp4"
 }
