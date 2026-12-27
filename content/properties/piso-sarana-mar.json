@@ -8,7 +8,7 @@
   "zone": "ibiza-town",
   "area": "Sarana · Ibiza",
   "price": "€9,000,000",
-  "price_note": "New build, completed in 2024. Images show a furnishing proposal; wardrobes and finishes can be customised.",
+  "price_note": "New build, completed in 2024. The first interior images show a furnishing proposal; the rest are real photographs of the apartment as delivered. Wardrobes and finishes can be customised.",
   "title": "A five-bedroom residence over the Mediterranean and Dalt Vila",
   "lead": "619 m² on a single floor of the Sarana building, with five en-suite bedrooms, a 92 m² living and dining room and 145 m² of terraces.",
   "short": "A new-build five-bedroom apartment in Sarana, with views of the sea and Dalt Vila.",
@@ -72,6 +72,8 @@
   "location": "Sarana, a new residential development in Ibiza, close to Ibiza Town and the marina, with views of the sea and Dalt Vila.",
   "hero": "img/piso-sarana-mar/piso-sarana-mar-01.jpg",
   "gallery": [
+    "img/piso-sarana-mar/piso-sarana-mar-v1.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-v2.jpg",
     "img/piso-sarana-mar/piso-sarana-mar-02.jpg",
     "img/piso-sarana-mar/piso-sarana-mar-03.jpg",
     "img/piso-sarana-mar/piso-sarana-mar-04.jpg",
@@ -89,7 +91,20 @@
     "img/piso-sarana-mar/piso-sarana-mar-16.jpg",
     "img/piso-sarana-mar/piso-sarana-mar-17.jpg",
     "img/piso-sarana-mar/piso-sarana-mar-18.jpg",
-    "img/piso-sarana-mar/piso-sarana-mar-19.jpg"
+    "img/piso-sarana-mar/piso-sarana-mar-19.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-r00.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-r01.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-r02.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-r03.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-r04.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-r05.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-r06.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-r07.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-r08.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-r09.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-r10.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-r11.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-r12.jpg"
   ],
   "video": ""
 }
