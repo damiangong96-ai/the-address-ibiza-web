@@ -1,6 +1,6 @@
 {
   "name": "Can Cala Conta 1",
-  "published": false,
+  "published": true,
   "order": 4,
   "operation": "sale",
   "category": "villa",
@@ -19,16 +19,16 @@
       "label": "m² built"
     },
     {
+      "value": "180",
+      "label": "m² usable"
+    },
+    {
       "value": "997",
       "label": "m² plot"
     },
     {
       "value": "4",
       "label": "bedrooms"
-    },
-    {
-      "value": "3",
-      "label": "bathrooms"
     }
   ],
   "features": [
@@ -39,6 +39,10 @@
     {
       "label": "Views",
       "value": "Sea, mountains and panoramic views"
+    },
+    {
+      "label": "Bathrooms",
+      "value": "Three bathrooms"
     },
     {
       "label": "Bedrooms",
@@ -66,7 +70,52 @@
     }
   ],
   "location": "Cala Conta, Sant Josep de sa Talaia, in a rural setting a few minutes from the beach.",
-  "hero": "",
-  "gallery": [],
+  "hero": "img/can-cala-conta-1/can-cala-conta-1-01.jpg",
+  "gallery": [
+    "img/can-cala-conta-1/can-cala-conta-1-02.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-03.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-04.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-05.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-06.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-07.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-08.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-09.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-10.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-11.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-12.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-13.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-14.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-15.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-16.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-17.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-18.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-19.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-20.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-21.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-22.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-23.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-24.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-25.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-26.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-27.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-28.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-29.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-30.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-31.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-32.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-33.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-34.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-35.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-36.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-37.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-38.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-39.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-40.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-41.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-42.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-43.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-44.jpg",
+    "img/can-cala-conta-1/can-cala-conta-1-45.jpg"
+  ],
   "video": ""
 }

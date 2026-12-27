@@ -23,6 +23,7 @@ ZONES={
  'san-rafael':('San Rafael',39,57,'38.958° N · 1.402° E'),
  'san-antonio':('San Antonio',20,50,'38.980° N · 1.303° E'),
  'cala-conta':('Cala Conta',8,57,'38.964° N · 1.222° E'),
+ 'cala-carbo':('Cala Carbó',16,74,'38.875° N · 1.233° E'),
  'cala-tarida':('Cala Tarida',12,64,'38.940° N · 1.236° E'),
  'sant-josep':('Sant Josep',25,71,'38.921° N · 1.296° E'),
  'es-cubells':('Es Cubells',30,87,'38.866° N · 1.287° E'),
