@@ -354,6 +354,13 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .jr .head .p{color:var(--ink-2);justify-self:end}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2vw,30px)}
 .cards a:nth-child(3n+2){margin-top:clamp(40px,8vh,90px)}
+.grp+.grp{margin-top:clamp(90px,13vh,150px)}
+.gh{display:flex;align-items:baseline;justify-content:space-between;border-top:1px solid rgba(77,14,19,.22);padding-top:18px;margin-bottom:clamp(28px,4vh,44px)}
+.gh h3{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2.2vw,34px);color:var(--night-2)}
+.gh span{font-family:var(--serif);font-size:18px;color:#9a6f6a}
+.gnav{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;justify-self:end}
+.gnav a{font-size:10px;letter-spacing:.24em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:3px;color:var(--ink-2)}
+.jr .head>div:last-child{justify-self:end}
 .jc .im{aspect-ratio:4/5;overflow:hidden;background:var(--sand)}
 .jc .im img{width:100%;height:100%;object-fit:cover;transition:transform 1200ms var(--ease),filter 600ms ease}
 @media (hover:hover) and (pointer:fine){.jc:hover .im img{transform:scale(1.04)}}
@@ -363,7 +370,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .jc h3{font-family:var(--serif);font-weight:400;font-size:26px;text-transform:uppercase;line-height:1.05;margin-top:2px}
 .jc p{font-size:14px;color:var(--ink-2);margin-top:8px;max-width:38ch}
 .jc .more{display:inline-block;margin-top:14px;font-size:10px;letter-spacing:.26em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:3px}
-@media (max-width:900px){.cards{grid-template-columns:1fr 1fr}.cards a:nth-child(n){margin-top:0}.jr .head{grid-template-columns:1fr}.jr .head .p{justify-self:start}}
+@media (max-width:900px){.jr .head>div:last-child{justify-self:start}.gnav{justify-self:start}.cards{grid-template-columns:1fr 1fr}.cards a:nth-child(n){margin-top:0}.jr .head{grid-template-columns:1fr}.jr .head .p{justify-self:start}}
 @media (max-width:560px){.cards{grid-template-columns:1fr}}
 
 /* private viewing */

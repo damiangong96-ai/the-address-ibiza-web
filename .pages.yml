@@ -49,15 +49,13 @@ content:
             - value: holiday
               label: Alquiler vacacional
       - name: category
-        label: Tipo (para la portada)
+        label: Sección de la web
         type: select
         default: villa
         options:
           values:
-            - value: finca
-              label: Finca
             - value: villa
-              label: Villa
+              label: Villa / finca
             - value: apartment
               label: Apartamento
       - name: kind
