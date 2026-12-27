@@ -1,7 +1,7 @@
 {
   "name": "High-End Apartment",
   "published": true,
-  "order": 10,
+  "order": 11,
   "operation": "rent",
   "category": "apartment",
   "kind": "Apartment",

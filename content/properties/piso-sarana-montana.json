@@ -1,0 +1,96 @@
+{
+  "name": "Piso Sarana Montaña",
+  "published": true,
+  "order": 9,
+  "operation": "sale",
+  "category": "apartment",
+  "kind": "New-build apartment",
+  "zone": "ibiza-town",
+  "area": "Sarana · Ibiza",
+  "price": "€3,280,000",
+  "price_note": "New build, completed in 2024. Interior images are virtually furnished.",
+  "title": "A new-build apartment with mountain views in Sarana",
+  "lead": "312 m² with three en-suite bedrooms, a 67 m² terrace and a 102 m² living room, in one of Ibiza’s most outstanding new residential developments.",
+  "short": "A new-build three-bedroom apartment in Sarana, with mountain views.",
+  "description": "A new-build apartment in the Sarana building, one of the most outstanding residential developments in Ibiza, completed in 2024. It enjoys pleasant views of the mountains and combines contemporary design, generous spaces and a high level of comfort.\n\nIts 312 m² open onto a 67 m² terrace, made for enjoying the island’s climate. The 102 m² living and dining room has large windows that connect it to the terrace, a perfect space for entertaining or for family life.\n\nThere are three spacious bedrooms, all with en-suite bathrooms in natural stone and high-quality finishes, as well as a walk-in dressing room. The kitchen, with a central marble island, is fully equipped with top-brand appliances. Residents enjoy a communal pool, a rooftop terrace and 24-hour security.",
+  "facts": [
+    {
+      "value": "312",
+      "label": "m² built"
+    },
+    {
+      "value": "67",
+      "label": "m² terrace"
+    },
+    {
+      "value": "3",
+      "label": "en-suite bedrooms"
+    },
+    {
+      "value": "2024",
+      "label": "new build"
+    }
+  ],
+  "features": [
+    {
+      "label": "Views",
+      "value": "Mountain views"
+    },
+    {
+      "label": "Living",
+      "value": "102 m² open-plan living and dining room"
+    },
+    {
+      "label": "Kitchen",
+      "value": "Designer kitchen with marble island and top-brand appliances"
+    },
+    {
+      "label": "Bedrooms",
+      "value": "Three bedrooms, all en suite, with walk-in dressing room"
+    },
+    {
+      "label": "Climate",
+      "value": "Central air conditioning and aerothermal energy"
+    },
+    {
+      "label": "Building",
+      "value": "Communal pool, rooftop terrace and lift"
+    },
+    {
+      "label": "Security",
+      "value": "24-hour security and concierge"
+    },
+    {
+      "label": "Extras",
+      "value": "Storage room and service room"
+    }
+  ],
+  "location": "Sarana, a new residential development in Ibiza, close to Ibiza Town and the marina.",
+  "hero": "img/piso-sarana-montana/piso-sarana-montana-01.jpg",
+  "gallery": [
+    "img/piso-sarana-montana/piso-sarana-montana-02.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-03.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-04.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-05.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-06.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-07.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-08.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-09.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-10.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-11.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-12.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-13.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-14.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-15.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-16.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-17.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-18.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-19.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-20.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-21.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-22.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-23.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-24.jpg"
+  ],
+  "video": ""
+}
