@@ -1,0 +1,95 @@
+{
+  "name": "Piso Sarana Mar",
+  "published": true,
+  "order": 10,
+  "operation": "sale",
+  "category": "apartment",
+  "kind": "New-build apartment",
+  "zone": "ibiza-town",
+  "area": "Sarana · Ibiza",
+  "price": "€9,000,000",
+  "price_note": "New build, completed in 2024. Images show a furnishing proposal; wardrobes and finishes can be customised.",
+  "title": "A five-bedroom residence over the Mediterranean and Dalt Vila",
+  "lead": "619 m² on a single floor of the Sarana building, with five en-suite bedrooms, a 92 m² living and dining room and 145 m² of terraces.",
+  "short": "A new-build five-bedroom apartment in Sarana, with views of the sea and Dalt Vila.",
+  "description": "An exceptional apartment in the Sarana building, completed in 2024, with views of the Mediterranean and of Dalt Vila. Its 619 m² are laid out on a single floor and open onto 145 m² of terraces wrapped in the building’s sculpted white canopy.\n\nThe 92 m² living and dining room is lined with backlit wood-and-glass shelving and flows into a 31 m² kitchen with a black marble island. A second living room, a wine cellar and a storage room complete the day areas.\n\nThere are five bedrooms, all en suite, with travertine bathrooms and wardrobes that can be designed to the buyer’s taste; the principal suite has its own walk-in dressing room and freestanding bath. Residents share an infinity pool and a solarium with 360-degree views, with 24-hour security.",
+  "facts": [
+    {
+      "value": "619",
+      "label": "m² built"
+    },
+    {
+      "value": "145",
+      "label": "m² terraces"
+    },
+    {
+      "value": "5",
+      "label": "en-suite bedrooms"
+    },
+    {
+      "value": "2024",
+      "label": "new build"
+    }
+  ],
+  "features": [
+    {
+      "label": "Views",
+      "value": "Sea, bay and Dalt Vila views"
+    },
+    {
+      "label": "Living",
+      "value": "92 m² living and dining room, plus a second living room"
+    },
+    {
+      "label": "Kitchen",
+      "value": "31 m² designer kitchen with black marble island"
+    },
+    {
+      "label": "Bedrooms",
+      "value": "Five bedrooms, all en suite, with customisable wardrobes"
+    },
+    {
+      "label": "Principal suite",
+      "value": "Walk-in dressing room and freestanding bath"
+    },
+    {
+      "label": "Extras",
+      "value": "Wine cellar, storage room and staff room"
+    },
+    {
+      "label": "Climate",
+      "value": "Central air conditioning and aerothermal energy"
+    },
+    {
+      "label": "Building",
+      "value": "Infinity pool, 360° solarium, lift, concierge and 24/7 security"
+    },
+    {
+      "label": "Reference",
+      "value": "321055"
+    }
+  ],
+  "location": "Sarana, a new residential development in Ibiza, close to Ibiza Town and the marina, with views of the sea and Dalt Vila.",
+  "hero": "img/piso-sarana-mar/piso-sarana-mar-01.jpg",
+  "gallery": [
+    "img/piso-sarana-mar/piso-sarana-mar-02.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-03.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-04.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-05.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-06.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-07.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-08.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-09.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-10.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-11.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-12.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-13.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-14.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-15.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-16.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-17.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-18.jpg",
+    "img/piso-sarana-mar/piso-sarana-mar-19.jpg"
+  ],
+  "video": ""
+}
