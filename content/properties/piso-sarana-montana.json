@@ -37,6 +37,10 @@
       "value": "Mountain views"
     },
     {
+      "label": "Terrace",
+      "value": "67 m² wraparound terrace with planters and sculpted canopy"
+    },
+    {
       "label": "Living",
       "value": "102 m² open-plan living and dining room"
     },
@@ -86,6 +90,10 @@
     "img/piso-sarana-montana/piso-sarana-montana-17.jpg",
     "img/piso-sarana-montana/piso-sarana-montana-18.jpg",
     "img/piso-sarana-montana/piso-sarana-montana-19.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-t01.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-t02.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-t03.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-t04.jpg",
     "img/piso-sarana-montana/piso-sarana-montana-21.jpg",
     "img/piso-sarana-montana/piso-sarana-montana-22.jpg",
     "img/piso-sarana-montana/piso-sarana-montana-r01.jpg",
@@ -106,7 +114,12 @@
     "img/piso-sarana-montana/piso-sarana-montana-r16.jpg",
     "img/piso-sarana-montana/piso-sarana-montana-r17.jpg",
     "img/piso-sarana-montana/piso-sarana-montana-r18.jpg",
-    "img/piso-sarana-montana/piso-sarana-montana-r19.jpg"
+    "img/piso-sarana-montana/piso-sarana-montana-r19.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-s01.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-s02.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-s03.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-s04.jpg",
+    "img/piso-sarana-montana/piso-sarana-montana-s05.jpg"
   ],
   "video": ""
 }
