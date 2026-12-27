@@ -1,0 +1,72 @@
+{
+  "name": "Can Jondal 1",
+  "published": false,
+  "order": 6,
+  "operation": "holiday",
+  "category": "villa",
+  "kind": "Villa",
+  "zone": "cala-jondal",
+  "area": "Cala Jondal · Sant Josep · Ibiza",
+  "price": "",
+  "price_note": "Rates depend on the dates and are shared on request. Includes the house team, utilities, Wi-Fi, bed linen and towels.",
+  "title": "A private estate above Cala Jondal",
+  "lead": "A villa for large groups on 24,000 m² of private land, with an infinity pool facing the sea, two minutes from Cala Jondal.",
+  "short": "A holiday villa for large groups above Cala Jondal.",
+  "description": "A private luxury villa above Cala Jondal, on Ibiza’s south-west coast, made for families and groups of friends who want space, privacy and the sea in view.\n\nAround 1,100 m² of living space sit on a 24,000 m² estate. Inside: a fully equipped kitchen, a media room, a games room with billiards and a private gym. Outside: an infinity pool facing the sea, a shaded poolside terrace, a roof terrace, an outdoor dining area for the whole group and views over the sea and Formentera.\n\nA dedicated house team looks after guests during their stay, and a private chef, transfers and boat days can be arranged.",
+  "facts": [
+    {
+      "value": "1,100",
+      "label": "m² living space"
+    },
+    {
+      "value": "24,000",
+      "label": "m² estate"
+    },
+    {
+      "value": "2",
+      "label": "min to Cala Jondal"
+    },
+    {
+      "value": "15",
+      "label": "min to Ibiza Town"
+    }
+  ],
+  "features": [
+    {
+      "label": "Pool",
+      "value": "Infinity pool facing the sea"
+    },
+    {
+      "label": "Leisure",
+      "value": "Private gym, media room and games room with billiards"
+    },
+    {
+      "label": "Outdoors",
+      "value": "Poolside terrace, roof terrace and outdoor dining"
+    },
+    {
+      "label": "Views",
+      "value": "Sea and island views"
+    },
+    {
+      "label": "Service",
+      "value": "Dedicated house team"
+    },
+    {
+      "label": "On request",
+      "value": "Private chef, transfers and boat days"
+    },
+    {
+      "label": "Families",
+      "value": "Welcome"
+    },
+    {
+      "label": "Licence",
+      "value": "ETV-2165-E"
+    }
+  ],
+  "location": "Above Cala Jondal, Sant Josep: 2 minutes to the beach, 10 minutes to the airport and 15 minutes to Ibiza Town.",
+  "hero": "",
+  "gallery": [],
+  "video": ""
+}

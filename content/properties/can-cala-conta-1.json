@@ -1,0 +1,72 @@
+{
+  "name": "Can Cala Conta 1",
+  "published": false,
+  "order": 4,
+  "operation": "sale",
+  "category": "villa",
+  "kind": "Villa",
+  "zone": "cala-conta",
+  "area": "Cala Conta · Sant Josep · Ibiza",
+  "price": "€2,995,000",
+  "price_note": "",
+  "title": "A renovated villa minutes from Cala Conta",
+  "lead": "Four bedrooms, a private pool and sea views, fully renovated and ready to move into, three minutes from one of Ibiza’s most beautiful beaches.",
+  "short": "A renovated four-bedroom villa near Cala Conta.",
+  "description": "A fully renovated villa on Ibiza’s west coast, three minutes from Cala Conta beach and ready to move into.\n\nThe home combines a modern look with Mediterranean character. Its four generous bedrooms, three of them en suite, give family and guests their own privacy, and every room is finished to a high standard in a calm, contemporary style.\n\nOutside, a private garden and pool, a terrace and a chill-out area open onto views of the sea, the hills and the island’s famous sunsets.",
+  "facts": [
+    {
+      "value": "322",
+      "label": "m² built"
+    },
+    {
+      "value": "997",
+      "label": "m² plot"
+    },
+    {
+      "value": "4",
+      "label": "bedrooms"
+    },
+    {
+      "value": "3",
+      "label": "bathrooms"
+    }
+  ],
+  "features": [
+    {
+      "label": "Outdoors",
+      "value": "Private garden, pool, terrace and chill-out area"
+    },
+    {
+      "label": "Views",
+      "value": "Sea, mountains and panoramic views"
+    },
+    {
+      "label": "Bedrooms",
+      "value": "Four bedrooms, three en suite"
+    },
+    {
+      "label": "Climate",
+      "value": "Ducted air conditioning and central heating"
+    },
+    {
+      "label": "Storage",
+      "value": "Storage room and dressing room"
+    },
+    {
+      "label": "Parking",
+      "value": "Private enclosed garage"
+    },
+    {
+      "label": "Condition",
+      "value": "Fully renovated, ready to move into"
+    },
+    {
+      "label": "Beach",
+      "value": "Three minutes from Cala Conta"
+    }
+  ],
+  "location": "Cala Conta, Sant Josep de sa Talaia, in a rural setting a few minutes from the beach.",
+  "hero": "",
+  "gallery": [],
+  "video": ""
+}
