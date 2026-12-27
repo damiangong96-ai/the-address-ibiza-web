@@ -1,0 +1,96 @@
+{
+  "name": "Can Cala Conta 2",
+  "published": true,
+  "order": 6,
+  "operation": "sale",
+  "category": "villa",
+  "kind": "Villa",
+  "zone": "cala-conta",
+  "area": "Cala Conta · Sant Josep · Ibiza",
+  "price": "€3,200,000",
+  "price_note": "Part of a private, gated development of four villas, each with its own interior design.",
+  "title": "Mediterranean architecture, sunset views over the sea",
+  "lead": "A modern five-bedroom villa in a gated development near Cala Conta and Cala Bassa, with a private pool and sunset views.",
+  "short": "A modern five-bedroom villa near Cala Conta.",
+  "description": "A modern villa on Ibiza’s west coast, about a ten-minute walk from the clear waters of Cala Conta and Cala Bassa, in a quiet, low-density setting surrounded by nature and open views.\n\nThe house combines classic Mediterranean architecture with contemporary design. It is arranged over several levels, with a bright living room, a kitchen, five bedrooms and four bathrooms, and natural stone walls that run from the interiors out onto the terraces. Large windows and sliding doors connect every space with the outside.\n\nThe private pool and garden, the shaded pergola and the roof terrace face west, made for long evenings and Ibiza’s famous sunsets. Equally suited as a main home, a second residence or an investment.\n\nThe villa is one of four in a private, secured development, each with its own interior design.",
+  "facts": [
+    {
+      "value": "5",
+      "label": "bedrooms"
+    },
+    {
+      "value": "4",
+      "label": "bathrooms"
+    },
+    {
+      "value": "10",
+      "label": "min walk to Cala Conta"
+    },
+    {
+      "value": "4",
+      "label": "villas in the development"
+    }
+  ],
+  "features": [
+    {
+      "label": "Outdoors",
+      "value": "Private pool, garden and pergola"
+    },
+    {
+      "label": "Terraces",
+      "value": "Several terraces and a roof terrace with sunset views"
+    },
+    {
+      "label": "Interior",
+      "value": "Natural stone walls and contemporary design"
+    },
+    {
+      "label": "Layout",
+      "value": "Arranged over several levels"
+    },
+    {
+      "label": "Setting",
+      "value": "Private, gated development of four villas"
+    },
+    {
+      "label": "Use",
+      "value": "Main home, second residence or investment"
+    },
+    {
+      "label": "Beaches",
+      "value": "Cala Conta and Cala Bassa within walking distance"
+    }
+  ],
+  "location": "Near Cala Conta, Sant Josep de sa Talaia, on the west coast, with easy access to amenities and main roads.",
+  "hero": "img/can-cala-conta-2/can-cala-conta-2-01.jpg",
+  "gallery": [
+    "img/can-cala-conta-2/can-cala-conta-2-02.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-03.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-04.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-05.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-06.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-07.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-08.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-09.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-10.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-11.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-12.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-13.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-14.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-15.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-16.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-17.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-18.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-19.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-20.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-21.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-22.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-23.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-24.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-25.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-26.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-27.jpg",
+    "img/can-cala-conta-2/can-cala-conta-2-28.jpg"
+  ],
+  "video": ""
+}

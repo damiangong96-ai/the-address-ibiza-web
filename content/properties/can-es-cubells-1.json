@@ -1,0 +1,96 @@
+{
+  "name": "Can Es Cubells 1",
+  "published": true,
+  "order": 4,
+  "operation": "sale",
+  "category": "villa",
+  "kind": "Villa",
+  "zone": "es-cubells",
+  "area": "Es Cubells · Sant Josep · Ibiza",
+  "price": "€21,000,000",
+  "price_note": "",
+  "title": "Sea views over Formentera from a 10,000 m² estate",
+  "lead": "A contemporary nine-bedroom villa with a guest house and 420 m² of terraces, facing the sea and Formentera on Ibiza’s south-west coast.",
+  "short": "A nine-bedroom sea-view estate facing Formentera.",
+  "description": "A contemporary luxury villa in Es Cubells, on Ibiza’s south-west coast, with panoramic views of the sea and the island of Formentera and untouched nature all around.\n\nThe estate covers 10,000 m², with 470 m² built between the main house and a guest house, and some 420 m² of open terraces. The main house has a living room with sea views, a fully equipped kitchen and dining area, five bedrooms and five bathrooms. The guest house adds its own kitchen, living area, two bedrooms and a bathroom, alongside a private gym. In all, nine bedrooms and eight bathrooms.\n\nOutside, a 48 m² pool, a front-line garden and an outdoor lounge and dining area for 20 people make the most of the light and the view.\n\nThe finishes are of the highest level: travertine floors inside and out, a Varenna kitchen, Porcelanosa bathrooms, minimal panoramic windows, home automation by JUNG, Daikin air conditioning, underfloor heating, a Sonos sound system with Bowers & Wilkins speakers and a high-security system.",
+  "facts": [
+    {
+      "value": "470",
+      "label": "m² built"
+    },
+    {
+      "value": "10,000",
+      "label": "m² plot"
+    },
+    {
+      "value": "9",
+      "label": "bedrooms"
+    },
+    {
+      "value": "8",
+      "label": "bathrooms"
+    }
+  ],
+  "features": [
+    {
+      "label": "Views",
+      "value": "Panoramic sea views over Formentera"
+    },
+    {
+      "label": "Layout",
+      "value": "Main house and guest house, with private gym"
+    },
+    {
+      "label": "Outdoors",
+      "value": "48 m² pool, 420 m² of terraces and front-line garden"
+    },
+    {
+      "label": "Entertaining",
+      "value": "Outdoor lounge and dining for 20 people"
+    },
+    {
+      "label": "Finishes",
+      "value": "Travertine floors, Varenna kitchen, Porcelanosa bathrooms"
+    },
+    {
+      "label": "Technology",
+      "value": "JUNG home automation, Sonos with Bowers & Wilkins speakers, fibre optic"
+    },
+    {
+      "label": "Climate",
+      "value": "Daikin VRV air conditioning and underfloor heating"
+    },
+    {
+      "label": "Security",
+      "value": "High-security system and private garage"
+    }
+  ],
+  "location": "Es Cubells, Sant Josep: 7 minutes from Cala d’Hort, 15 minutes from the airport and 20 minutes from Ibiza Town.",
+  "hero": "img/can-es-cubells-1/can-es-cubells-1-01.jpg",
+  "gallery": [
+    "img/can-es-cubells-1/can-es-cubells-1-02.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-03.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-04.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-05.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-06.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-07.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-08.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-09.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-10.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-11.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-12.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-13.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-14.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-15.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-16.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-17.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-18.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-19.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-20.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-21.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-22.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-23.jpg",
+    "img/can-es-cubells-1/can-es-cubells-1-24.jpg"
+  ],
+  "video": ""
+}
